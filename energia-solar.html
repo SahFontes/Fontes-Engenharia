@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Energia Solar | Fontes Engenharia</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+            FONTES ENGENHARIA
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="#beneficios">Benefícios</a></li>
+                <li><a href="#processo">Processo</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <video autoplay muted loop playsinline class="video-bg">
+            <source src="img/energia-solar.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content">
+
+            <span class="tag">
+                Energia Inteligente para o Futuro
+            </span>
+
+            <h1>
+                Economize até 95% na sua conta de energia
+            </h1>
+
+            <p>
+                Desenvolvemos sistemas fotovoltaicos para residências,
+                empresas e propriedades rurais, proporcionando economia,
+                sustentabilidade e valorização do imóvel.
+            </p>
+
+            <a href="contato.html" class="btn-primary">
+                Solicitar Análise Gratuita
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- BENEFÍCIOS -->
+
+    <section class="servicos" id="beneficios">
+
+        <h2>Benefícios da Energia Solar</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Economia</h3>
+                <p>
+                    Reduza drasticamente sua conta de energia.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Sustentabilidade</h3>
+                <p>
+                    Produza energia limpa e renovável.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Valorização</h3>
+                <p>
+                    Seu imóvel se torna mais atrativo no mercado.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SIMULADOR -->
+
+    <section class="sobre">
+
+        <h2>Simule sua Economia</h2>
+
+        <p>
+            Informe sua conta média mensal:
+        </p>
+
+        <input type="number" id="conta" placeholder="Ex: 500" style="
+            padding:15px;
+            width:300px;
+            max-width:100%;
+            border:none;
+            border-radius:10px;
+            margin-top:20px;
+            ">
+
+        <br><br>
+
+        <button onclick="simular()" class="btn-primary" style="border:none; cursor:pointer;">
+            Calcular
+        </button>
+
+        <div id="resultado" style="margin-top:30px; font-size:1.3rem;">
+        </div>
+
+    </section>
+
+    <!-- PROCESSO -->
+
+    <section class="numeros" id="processo">
+
+        <div class="numero">
+            <h3>1</h3>
+            <p>Análise</p>
+        </div>
+
+        <div class="numero">
+            <h3>2</h3>
+            <p>Projeto</p>
+        </div>
+
+        <div class="numero">
+            <h3>3</h3>
+            <p>Instalação</p>
+        </div>
+
+        <div class="numero">
+            <h3>4</h3>
+            <p>Economia</p>
+        </div>
+
+    </section>
+
+    <!-- CTA -->
+
+    <section class="cta">
+
+        <h2>
+            Comece a economizar hoje mesmo.
+        </h2>
+
+        <a href="https://wa.me/5514996770181" target="_blank" class="btn-primary">
+
+            Falar com Especialista
+
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>Fontes Engenharia</h3>
+
+        <p>Botucatu - SP</p>
+
+        <p>sarah@gmail.com</p>
+
+        <p>(14) 99677-0181</p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+    <script>
+
+        function simular() {
+
+            let valor =
+                Number(
+                    document.getElementById("conta").value
+                );
+
+            let economia =
+                valor * 0.90;
+
+            let anual =
+                economia * 12;
+
+            document
+                .getElementById("resultado")
+                .innerHTML =
+
+                `
+            <strong>Economia estimada:</strong><br><br>
+
+            R$ ${economia.toFixed(2)}
+            por mês
+
+            <br><br>
+
+            R$ ${anual.toFixed(2)}
+            por ano
+            `;
+        }
+
+    </script>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fontes Engenharia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/yourkit.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">FONTES ENGENHARIA</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="energia-solar.html">Energia Solar</a></li>
+                <li><a href="engenharia-civil.html">Engenharia Civil</a></li>
+                <li><a href="engenharia-eletrica.html">Engenharia Elétrica</a></li>
+                <li><a href="index.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle">🌙</button>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+
+        <video autoplay muted loop playsinline class="video-bg">
+            <source src="img/contrato" type="video/mp4">
+        </video>
+
+        <div class="hero-content">
+            <span class="tag">Entre em Contato</span>
+            <h1>Vamos transformar seu projeto em realidade</h1>
+            <p>
+                Solite um orçamento sem compromisso. Nossa equipe está pronta para atender você!
+            </p>
+            <div class="hero-buttons">
+                <a href="#solicitar" class="btn-primary">Solicitar Orçamento</a>
+                <a href="sobre.html" class="btn-secondary">Conhecer Serviços</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="servicos">
+        <section class="contato-section">
+
+            <h2>Fale Conosco</h2>
+
+            <div class="contato-grid">
+
+                <div class="contact-box" id="solicitar">
+
+                    <h3>Solicite seu orçamento</h3>
+
+                    <p>
+                        Preencha o formulário e nossa equipe entrará em contato.
+                    </p>
+
+                    <form action="https://formspree.io/f/mzdqgyke" method="POST">
+
+                        <div class="mb-3">
+                            <label class="form-label">Nome Completo</label>
+                            <input type="text" name="nome" class="form-control" placeholder="Digite seu nome" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">E-mail</label>
+                            <input type="email" name="email" class="form-control" placeholder="email@exemplo.com"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Telefone</label>
+                            <input type="tel" name="telefone" class="form-control" placeholder="(00) 00000-0000"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Serviço</label>
+
+                            <select class="form-select" name="servico">
+
+                                <option>Energia Solar</option>
+                                <option>Engenharia Elétrica</option>
+                                <option>Engenharia Civil</option>
+                                <option>Consultoria</option>
+
+                            </select>
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="form-label">Mensagem</label>
+
+                            <textarea class="form-control" rows="6" name="mensagem"
+                                placeholder="Conte um pouco sobre seu projeto..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary-custom">
+                            Solicitar Atendimento
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <div class="contact-info">
+
+                    <h3>Informações</h3>
+
+                    <div class="info-item">
+                        📍 Botucatu - SP
+                    </div>
+
+                    <div class="info-item">
+                        📧 fontes@gmail.com
+                    </div>
+
+                    <div class="info-item">
+                        📱 (14) 99677-0181
+                    </div>
+
+                    <br>
+
+                    <a href="https://wa.me/5514996770181" target="_blank" class="btn-primary">
+                        Conversar no WhatsApp
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </section>
+
+    <section class="sobre">
+        <h2>
+            Nossa Localização
+        </h2>
+        <br>
+        <iframe src="https://www.google.com/maps?q=Botucatu%20SP&output=embed" width="100%" height="450"
+            style="border:0; border-radius:20px;" allowfullscreen="" loading="lazy">
+        </iframe>
+    </section>
+
+    <section class="cta">
+        <h2>
+            Engenharia com qualidade, inovação e confiança.
+        </h2>
+        <a href="https://wa.me/5514996770181" target="_blank" class="btn-primary">
+            Solicitar Orçamento
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>Fontes Engenharia</h3>
+        <p>Botucatu - SP</p>
+        <p>fontes@gmail.com</p>
+        <p>(14) 99677-0181</p>
+    </footer>
+
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/5514996770181" class="whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
